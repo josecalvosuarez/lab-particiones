@@ -1,0 +1,11 @@
+# Vagrant
+.vagrant/
+
+# Discos virtuales generados localmente
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+
+# Logs
+*.log
